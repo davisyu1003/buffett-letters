@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1960 巴菲特致合伙人信 — 巴菲特知识库</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<button class="hamburger" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+<aside class="sidebar" id="sidebar">
+<div class="sidebar-header"><a href="../index.html" class="logo">巴菲特知识库</a></div>
+<div class="sidebar-nav">
+<a href="../index.html" class="nav-link nav-home">🏠 首页</a>
+<div class="search-box"><input type="text" id="search-input" placeholder="搜索标题或内容..." autocomplete="off"><div id="search-results"></div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('00_索引')"><span class="caret"></span>索引<span class="badge">4</span></div>
+<div class="nav-group-items" id="00_索引">
+<a href="../index-pages/人物索引.html" class="nav-link" title="人物索引">人物索引</a>
+<a href="../index-pages/公司索引.html" class="nav-link" title="公司索引">公司索引</a>
+<a href="../index-pages/巴菲特致股东信总览.html" class="nav-link" title="巴菲特致股东信总览">巴菲特致股东信总览</a>
+<a href="../index-pages/核心思想图谱.html" class="nav-link" title="核心思想图谱">核心思想图谱</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title open" onclick="toggle('01_合伙人信')"><span class="caret"></span>合伙人信<span class="badge">35</span></div>
+<div class="nav-group-items open" id="01_合伙人信">
+<a href="1956-有限合伙协议.html" class="nav-link" title="1956 有限合伙协议">1956 有限合伙协议</a>
+<a href="1957-巴菲特致合伙人信.html" class="nav-link" title="1957 巴菲特致合伙人信">1957 巴菲特致合伙人信</a>
+<a href="1958-巴菲特致合伙人信.html" class="nav-link" title="1958 巴菲特致合伙人信">1958 巴菲特致合伙人信</a>
+<a href="1959-巴菲特致合伙人信.html" class="nav-link" title="1959 巴菲特致合伙人信">1959 巴菲特致合伙人信</a>
+<a href="1960-巴菲特致合伙人信.html" class="nav-link active" title="1960 巴菲特致合伙人信">1960 巴菲特致合伙人信</a>
+<a href="1961-巴菲特致合伙人信.html" class="nav-link" title="1961 巴菲特致合伙人信">1961 巴菲特致合伙人信</a>
+<a href="1961年中-巴菲特致合伙人信.html" class="nav-link" title="1961年中 巴菲特致合伙人信">1961年中 巴菲特致合伙人信</a>
+<a href="1962-巴菲特致合伙人信.html" class="nav-link" title="1962 巴菲特致合伙人信">1962 巴菲特致合伙人信</a>
+<a href="1962年11月-巴菲特致合伙人信.html" class="nav-link" title="1962年11月 巴菲特致合伙人信">1962年11月 巴菲特致合伙人信</a>
+<a href="1962年12月-巴菲特致合伙人信.html" class="nav-link" title="1962年12月 巴菲特致合伙人信">1962年12月 巴菲特致合伙人信</a>
+<a href="1962年中-巴菲特致合伙人信.html" class="nav-link" title="1962年中 巴菲特致合伙人信">1962年中 巴菲特致合伙人信</a>
+<a href="1963-巴菲特致合伙人信.html" class="nav-link" title="1963 巴菲特致合伙人信">1963 巴菲特致合伙人信</a>
+<a href="1963年11月-巴菲特致合伙人信.html" class="nav-link" title="1963年11月 巴菲特致合伙人信">1963年11月 巴菲特致合伙人信</a>
+<a href="1963年12月-巴菲特致合伙人信.html" class="nav-link" title="1963年12月 巴菲特致合伙人信">1963年12月 巴菲特致合伙人信</a>
+<a href="1963年中-巴菲特致合伙人信.html" class="nav-link" title="1963年中 巴菲特致合伙人信">1963年中 巴菲特致合伙人信</a>
+<a href="1964-巴菲特致合伙人信.html" class="nav-link" title="1964 巴菲特致合伙人信">1964 巴菲特致合伙人信</a>
+<a href="1964年中-巴菲特致合伙人信.html" class="nav-link" title="1964年中 巴菲特致合伙人信">1964年中 巴菲特致合伙人信</a>
+<a href="1965-巴菲特致合伙人信.html" class="nav-link" title="1965 巴菲特致合伙人信">1965 巴菲特致合伙人信</a>
+<a href="1965年11月-巴菲特致合伙人信.html" class="nav-link" title="1965年11月 巴菲特致合伙人信">1965年11月 巴菲特致合伙人信</a>
+<a href="1965年中-巴菲特致合伙人信.html" class="nav-link" title="1965年中 巴菲特致合伙人信">1965年中 巴菲特致合伙人信</a>
+<a href="1966-巴菲特致合伙人信.html" class="nav-link" title="1966 巴菲特致合伙人信">1966 巴菲特致合伙人信</a>
+<a href="1966年11月-巴菲特致合伙人信.html" class="nav-link" title="1966年11月 巴菲特致合伙人信">1966年11月 巴菲特致合伙人信</a>
+<a href="1966年中-巴菲特致合伙人信.html" class="nav-link" title="1966年中 巴菲特致合伙人信">1966年中 巴菲特致合伙人信</a>
+<a href="1967-巴菲特致合伙人信.html" class="nav-link" title="1967 巴菲特致合伙人信">1967 巴菲特致合伙人信</a>
+<a href="1967年10月-巴菲特致合伙人信.html" class="nav-link" title="1967年10月 巴菲特致合伙人信">1967年10月 巴菲特致合伙人信</a>
+<a href="1967年11月-巴菲特致合伙人信.html" class="nav-link" title="1967年11月 巴菲特致合伙人信">1967年11月 巴菲特致合伙人信</a>
+<a href="1967年中-巴菲特致合伙人信.html" class="nav-link" title="1967年中 巴菲特致合伙人信">1967年中 巴菲特致合伙人信</a>
+<a href="1968-巴菲特致合伙人信.html" class="nav-link" title="1968 巴菲特致合伙人信">1968 巴菲特致合伙人信</a>
+<a href="1968年11月-巴菲特致合伙人信.html" class="nav-link" title="1968年11月 巴菲特致合伙人信">1968年11月 巴菲特致合伙人信</a>
+<a href="1968年中-巴菲特致合伙人信.html" class="nav-link" title="1968年中 巴菲特致合伙人信">1968年中 巴菲特致合伙人信</a>
+<a href="1969年10月-巴菲特致合伙人信.html" class="nav-link" title="1969年10月 巴菲特致合伙人信">1969年10月 巴菲特致合伙人信</a>
+<a href="1969年12月-巴菲特致合伙人信.html" class="nav-link" title="1969年12月 巴菲特致合伙人信">1969年12月 巴菲特致合伙人信</a>
+<a href="1969年12月26日-巴菲特致合伙人信.html" class="nav-link" title="1969年12月26日 巴菲特致合伙人信">1969年12月26日 巴菲特致合伙人信</a>
+<a href="1969年5月-巴菲特致合伙人信.html" class="nav-link" title="1969年5月 巴菲特致合伙人信">1969年5月 巴菲特致合伙人信</a>
+<a href="1970年2月-巴菲特致合伙人信.html" class="nav-link" title="1970年2月 巴菲特致合伙人信">1970年2月 巴菲特致合伙人信</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('02_伯克希尔股东信')"><span class="caret"></span>伯克希尔股东信<span class="badge">60</span></div>
+<div class="nav-group-items" id="02_伯克希尔股东信">
+<a href="../berkshire/1965-巴菲特致股东信.html" class="nav-link" title="1965 巴菲特致股东信">1965 巴菲特致股东信</a>
+<a href="../berkshire/1966-巴菲特致股东信.html" class="nav-link" title="1966 巴菲特致股东信">1966 巴菲特致股东信</a>
+<a href="../berkshire/1967-巴菲特致股东信.html" class="nav-link" title="1967 巴菲特致股东信">1967 巴菲特致股东信</a>
+<a href="../berkshire/1968-巴菲特致股东信.html" class="nav-link" title="1968 巴菲特致股东信">1968 巴菲特致股东信</a>
+<a href="../berkshire/1969-巴菲特致股东信.html" class="nav-link" title="1969 巴菲特致股东信">1969 巴菲特致股东信</a>
+<a href="../berkshire/1970-巴菲特致股东信.html" class="nav-link" title="1970 巴菲特致股东信">1970 巴菲特致股东信</a>
+<a href="../berkshire/1971-巴菲特致股东信.html" class="nav-link" title="1971 巴菲特致股东信">1971 巴菲特致股东信</a>
+<a href="../berkshire/1972-巴菲特致股东信.html" class="nav-link" title="1972 巴菲特致股东信">1972 巴菲特致股东信</a>
+<a href="../berkshire/1973-巴菲特致股东信.html" class="nav-link" title="1973 巴菲特致股东信">1973 巴菲特致股东信</a>
+<a href="../berkshire/1974-巴菲特致股东信.html" class="nav-link" title="1974 巴菲特致股东信">1974 巴菲特致股东信</a>
+<a href="../berkshire/1975-巴菲特致股东信.html" class="nav-link" title="1975 巴菲特致股东信">1975 巴菲特致股东信</a>
+<a href="../berkshire/1976-巴菲特致股东信.html" class="nav-link" title="1976 巴菲特致股东信">1976 巴菲特致股东信</a>
+<a href="../berkshire/1977-巴菲特致股东信.html" class="nav-link" title="1977 巴菲特致股东信">1977 巴菲特致股东信</a>
+<a href="../berkshire/1978-巴菲特致股东信.html" class="nav-link" title="1978 巴菲特致股东信">1978 巴菲特致股东信</a>
+<a href="../berkshire/1979-巴菲特致股东信.html" class="nav-link" title="1979 巴菲特致股东信">1979 巴菲特致股东信</a>
+<a href="../berkshire/1980-巴菲特致股东信.html" class="nav-link" title="1980 巴菲特致股东信">1980 巴菲特致股东信</a>
+<a href="../berkshire/1981-巴菲特致股东信.html" class="nav-link" title="1981 巴菲特致股东信">1981 巴菲特致股东信</a>
+<a href="../berkshire/1982-巴菲特致股东信.html" class="nav-link" title="1982 巴菲特致股东信">1982 巴菲特致股东信</a>
+<a href="../berkshire/1983-巴菲特致股东信.html" class="nav-link" title="1983 巴菲特致股东信">1983 巴菲特致股东信</a>
+<a href="../berkshire/1984-巴菲特致股东信.html" class="nav-link" title="1984 巴菲特致股东信">1984 巴菲特致股东信</a>
+<a href="../berkshire/1985-巴菲特致股东信.html" class="nav-link" title="1985 巴菲特致股东信">1985 巴菲特致股东信</a>
+<a href="../berkshire/1986-巴菲特致股东信.html" class="nav-link" title="1986 巴菲特致股东信">1986 巴菲特致股东信</a>
+<a href="../berkshire/1987-巴菲特致股东信.html" class="nav-link" title="1987 巴菲特致股东信">1987 巴菲特致股东信</a>
+<a href="../berkshire/1988-巴菲特致股东信.html" class="nav-link" title="1988 巴菲特致股东信">1988 巴菲特致股东信</a>
+<a href="../berkshire/1989-巴菲特致股东信.html" class="nav-link" title="1989 巴菲特致股东信">1989 巴菲特致股东信</a>
+<a href="../berkshire/1990-巴菲特致股东信.html" class="nav-link" title="1990 巴菲特致股东信">1990 巴菲特致股东信</a>
+<a href="../berkshire/1991-巴菲特致股东信.html" class="nav-link" title="1991 巴菲特致股东信">1991 巴菲特致股东信</a>
+<a href="../berkshire/1992-巴菲特致股东信.html" class="nav-link" title="1992 巴菲特致股东信">1992 巴菲特致股东信</a>
+<a href="../berkshire/1993-巴菲特致股东信.html" class="nav-link" title="1993 巴菲特致股东信">1993 巴菲特致股东信</a>
+<a href="../berkshire/1994-巴菲特致股东信.html" class="nav-link" title="1994 巴菲特致股东信">1994 巴菲特致股东信</a>
+<a href="../berkshire/1995-巴菲特致股东信.html" class="nav-link" title="1995 巴菲特致股东信">1995 巴菲特致股东信</a>
+<a href="../berkshire/1996-巴菲特致股东信.html" class="nav-link" title="1996 巴菲特致股东信">1996 巴菲特致股东信</a>
+<a href="../berkshire/1997-巴菲特致股东信.html" class="nav-link" title="1997 巴菲特致股东信">1997 巴菲特致股东信</a>
+<a href="../berkshire/1998-巴菲特致股东信.html" class="nav-link" title="1998 巴菲特致股东信">1998 巴菲特致股东信</a>
+<a href="../berkshire/1999-巴菲特致股东信.html" class="nav-link" title="1999 巴菲特致股东信">1999 巴菲特致股东信</a>
+<a href="../berkshire/2000-巴菲特致股东信.html" class="nav-link" title="2000 巴菲特致股东信">2000 巴菲特致股东信</a>
+<a href="../berkshire/2001-巴菲特致股东信.html" class="nav-link" title="2001 巴菲特致股东信">2001 巴菲特致股东信</a>
+<a href="../berkshire/2002-巴菲特致股东信.html" class="nav-link" title="2002 巴菲特致股东信">2002 巴菲特致股东信</a>
+<a href="../berkshire/2003-巴菲特致股东信.html" class="nav-link" title="2003 巴菲特致股东信">2003 巴菲特致股东信</a>
+<a href="../berkshire/2004-巴菲特致股东信.html" class="nav-link" title="2004 巴菲特致股东信">2004 巴菲特致股东信</a>
+<a href="../berkshire/2005-巴菲特致股东信.html" class="nav-link" title="2005 巴菲特致股东信">2005 巴菲特致股东信</a>
+<a href="../berkshire/2006-巴菲特致股东信.html" class="nav-link" title="2006 巴菲特致股东信">2006 巴菲特致股东信</a>
+<a href="../berkshire/2007-巴菲特致股东信.html" class="nav-link" title="2007 巴菲特致股东信">2007 巴菲特致股东信</a>
+<a href="../berkshire/2008-巴菲特致股东信.html" class="nav-link" title="2008 巴菲特致股东信">2008 巴菲特致股东信</a>
+<a href="../berkshire/2009-巴菲特致股东信.html" class="nav-link" title="2009 巴菲特致股东信">2009 巴菲特致股东信</a>
+<a href="../berkshire/2010-巴菲特致股东信.html" class="nav-link" title="2010 巴菲特致股东信">2010 巴菲特致股东信</a>
+<a href="../berkshire/2011-巴菲特致股东信.html" class="nav-link" title="2011 巴菲特致股东信">2011 巴菲特致股东信</a>
+<a href="../berkshire/2012-巴菲特致股东信.html" class="nav-link" title="2012 巴菲特致股东信">2012 巴菲特致股东信</a>
+<a href="../berkshire/2013-巴菲特致股东信.html" class="nav-link" title="2013 巴菲特致股东信">2013 巴菲特致股东信</a>
+<a href="../berkshire/2014-巴菲特致股东信.html" class="nav-link" title="2014 巴菲特致股东信">2014 巴菲特致股东信</a>
+<a href="../berkshire/2015-巴菲特致股东信.html" class="nav-link" title="2015 巴菲特致股东信">2015 巴菲特致股东信</a>
+<a href="../berkshire/2016-巴菲特致股东信.html" class="nav-link" title="2016 巴菲特致股东信">2016 巴菲特致股东信</a>
+<a href="../berkshire/2017-巴菲特致股东信.html" class="nav-link" title="2017 巴菲特致股东信">2017 巴菲特致股东信</a>
+<a href="../berkshire/2018-巴菲特致股东信.html" class="nav-link" title="2018 巴菲特致股东信">2018 巴菲特致股东信</a>
+<a href="../berkshire/2019-巴菲特致股东信.html" class="nav-link" title="2019 巴菲特致股东信">2019 巴菲特致股东信</a>
+<a href="../berkshire/2020-巴菲特致股东信.html" class="nav-link" title="2020 巴菲特致股东信">2020 巴菲特致股东信</a>
+<a href="../berkshire/2021-巴菲特致股东信.html" class="nav-link" title="2021 巴菲特致股东信">2021 巴菲特致股东信</a>
+<a href="../berkshire/2022-巴菲特致股东信.html" class="nav-link" title="2022 巴菲特致股东信">2022 巴菲特致股东信</a>
+<a href="../berkshire/2023-巴菲特致股东信.html" class="nav-link" title="2023 巴菲特致股东信">2023 巴菲特致股东信</a>
+<a href="../berkshire/2024-巴菲特致股东信.html" class="nav-link" title="2024 巴菲特致股东信">2024 巴菲特致股东信</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('03_特别信件')"><span class="caret"></span>特别信件<span class="badge">3</span></div>
+<div class="nav-group-items" id="03_特别信件">
+<a href="../special/2014-伯克希尔的过去现在与未来.html" class="nav-link" title="2014 伯克希尔的过去现在与未来">2014 伯克希尔的过去现在与未来</a>
+<a href="../special/2014-副董事长的思考.html" class="nav-link" title="2014 副董事长的思考">2014 副董事长的思考</a>
+<a href="../special/2025-感恩节致辞.html" class="nav-link" title="2025 感恩节致辞">2025 感恩节致辞</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('概念')"><span class="caret"></span>概念<span class="badge">49</span></div>
+<div class="nav-group-items" id="概念">
+<a href="../concepts/买入价格.html" class="nav-link" title="买入价格">买入价格</a>
+<a href="../concepts/企业文化.html" class="nav-link" title="企业文化">企业文化</a>
+<a href="../concepts/低估.html" class="nav-link" title="低估">低估</a>
+<a href="../concepts/保险业.html" class="nav-link" title="保险业">保险业</a>
+<a href="../concepts/保险浮存金.html" class="nav-link" title="保险浮存金">保险浮存金</a>
+<a href="../concepts/债券.html" class="nav-link" title="债券">债券</a>
+<a href="../concepts/公司治理.html" class="nav-link" title="公司治理">公司治理</a>
+<a href="../concepts/内在价值.html" class="nav-link" title="内在价值">内在价值</a>
+<a href="../concepts/分散投资.html" class="nav-link" title="分散投资">分散投资</a>
+<a href="../concepts/可转换证券.html" class="nav-link" title="可转换证券">可转换证券</a>
+<a href="../concepts/品牌.html" class="nav-link" title="品牌">品牌</a>
+<a href="../concepts/商业模式.html" class="nav-link" title="商业模式">商业模式</a>
+<a href="../concepts/商誉.html" class="nav-link" title="商誉">商誉</a>
+<a href="../concepts/回购.html" class="nav-link" title="回购">回购</a>
+<a href="../concepts/复利.html" class="nav-link" title="复利">复利</a>
+<a href="../concepts/套利.html" class="nav-link" title="套利">套利</a>
+<a href="../concepts/媒体与出版.html" class="nav-link" title="媒体与出版">媒体与出版</a>
+<a href="../concepts/安全边际.html" class="nav-link" title="安全边际">安全边际</a>
+<a href="../concepts/市场先生.html" class="nav-link" title="市场先生">市场先生</a>
+<a href="../concepts/市场预测.html" class="nav-link" title="市场预测">市场预测</a>
+<a href="../concepts/市盈率.html" class="nav-link" title="市盈率">市盈率</a>
+<a href="../concepts/承保纪律.html" class="nav-link" title="承保纪律">承保纪律</a>
+<a href="../concepts/护城河.html" class="nav-link" title="护城河">护城河</a>
+<a href="../concepts/收购.html" class="nav-link" title="收购">收购</a>
+<a href="../concepts/有效市场.html" class="nav-link" title="有效市场">有效市场</a>
+<a href="../concepts/杠杆.html" class="nav-link" title="杠杆">杠杆</a>
+<a href="../concepts/特许经营权.html" class="nav-link" title="特许经营权">特许经营权</a>
+<a href="../concepts/留存收益.html" class="nav-link" title="留存收益">留存收益</a>
+<a href="../concepts/科技与互联网.html" class="nav-link" title="科技与互联网">科技与互联网</a>
+<a href="../concepts/税收效率.html" class="nav-link" title="税收效率">税收效率</a>
+<a href="../concepts/竞争优势.html" class="nav-link" title="竞争优势">竞争优势</a>
+<a href="../concepts/管理层.html" class="nav-link" title="管理层">管理层</a>
+<a href="../concepts/纺织业务.html" class="nav-link" title="纺织业务">纺织业务</a>
+<a href="../concepts/股东导向.html" class="nav-link" title="股东导向">股东导向</a>
+<a href="../concepts/股息.html" class="nav-link" title="股息">股息</a>
+<a href="../concepts/能力圈.html" class="nav-link" title="能力圈">能力圈</a>
+<a href="../concepts/能源.html" class="nav-link" title="能源">能源</a>
+<a href="../concepts/航空业.html" class="nav-link" title="航空业">航空业</a>
+<a href="../concepts/衍生品.html" class="nav-link" title="衍生品">衍生品</a>
+<a href="../concepts/诚信.html" class="nav-link" title="诚信">诚信</a>
+<a href="../concepts/账面价值.html" class="nav-link" title="账面价值">账面价值</a>
+<a href="../concepts/资本配置.html" class="nav-link" title="资本配置">资本配置</a>
+<a href="../concepts/透视盈余.html" class="nav-link" title="透视盈余">透视盈余</a>
+<a href="../concepts/通货膨胀.html" class="nav-link" title="通货膨胀">通货膨胀</a>
+<a href="../concepts/铁路运输.html" class="nav-link" title="铁路运输">铁路运输</a>
+<a href="../concepts/银行业.html" class="nav-link" title="银行业">银行业</a>
+<a href="../concepts/长期持有.html" class="nav-link" title="长期持有">长期持有</a>
+<a href="../concepts/集中投资.html" class="nav-link" title="集中投资">集中投资</a>
+<a href="../concepts/零售与消费.html" class="nav-link" title="零售与消费">零售与消费</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('公司')"><span class="caret"></span>公司<span class="badge">61</span></div>
+<div class="nav-group-items" id="公司">
+<a href="../companies/BNSF铁路.html" class="nav-link" title="BNSF铁路">BNSF铁路</a>
+<a href="../companies/IBM.html" class="nav-link" title="IBM">IBM</a>
+<a href="../companies/三井物产.html" class="nav-link" title="三井物产">三井物产</a>
+<a href="../companies/三菱商事.html" class="nav-link" title="三菱商事">三菱商事</a>
+<a href="../companies/世界图书百科全书.html" class="nav-link" title="世界图书百科全书">世界图书百科全书</a>
+<a href="../companies/中国石油.html" class="nav-link" title="中国石油">中国石油</a>
+<a href="../companies/中美能源.html" class="nav-link" title="中美能源">中美能源</a>
+<a href="../companies/伊斯卡.html" class="nav-link" title="伊斯卡">伊斯卡</a>
+<a href="../companies/伊藤忠商事.html" class="nav-link" title="伊藤忠商事">伊藤忠商事</a>
+<a href="../companies/伯克希尔哈撒韦.html" class="nav-link" title="伯克希尔哈撒韦">伯克希尔哈撒韦</a>
+<a href="../companies/伯克希尔哈撒韦能源.html" class="nav-link" title="伯克希尔哈撒韦能源">伯克希尔哈撒韦能源</a>
+<a href="../companies/克莱顿房屋.html" class="nav-link" title="克莱顿房屋">克莱顿房屋</a>
+<a href="../companies/内布拉斯加家具店.html" class="nav-link" title="内布拉斯加家具店">内布拉斯加家具店</a>
+<a href="../companies/冰雪皇后.html" class="nav-link" title="冰雪皇后">冰雪皇后</a>
+<a href="../companies/利捷航空.html" class="nav-link" title="利捷航空">利捷航空</a>
+<a href="../companies/华盛顿邮报.html" class="nav-link" title="华盛顿邮报">华盛顿邮报</a>
+<a href="../companies/卡夫亨氏.html" class="nav-link" title="卡夫亨氏">卡夫亨氏</a>
+<a href="../companies/可口可乐.html" class="nav-link" title="可口可乐">可口可乐</a>
+<a href="../companies/吉列.html" class="nav-link" title="吉列">吉列</a>
+<a href="../companies/喜诗糖果.html" class="nav-link" title="喜诗糖果">喜诗糖果</a>
+<a href="../companies/国民保险公司.html" class="nav-link" title="国民保险公司">国民保险公司</a>
+<a href="../companies/大都会通信.html" class="nav-link" title="大都会通信">大都会通信</a>
+<a href="../companies/威利家居.html" class="nav-link" title="威利家居">威利家居</a>
+<a href="../companies/威瑞森通讯.html" class="nav-link" title="威瑞森通讯">威瑞森通讯</a>
+<a href="../companies/富国银行.html" class="nav-link" title="富国银行">富国银行</a>
+<a href="../companies/州立农业保险.html" class="nav-link" title="州立农业保险">州立农业保险</a>
+<a href="../companies/布法罗新闻报.html" class="nav-link" title="布法罗新闻报">布法罗新闻报</a>
+<a href="../companies/康菲石油.html" class="nav-link" title="康菲石油">康菲石油</a>
+<a href="../companies/德克斯特鞋业.html" class="nav-link" title="德克斯特鞋业">德克斯特鞋业</a>
+<a href="../companies/房地美.html" class="nav-link" title="房地美">房地美</a>
+<a href="../companies/所罗门.html" class="nav-link" title="所罗门">所罗门</a>
+<a href="../companies/斯科特费泽.html" class="nav-link" title="斯科特费泽">斯科特费泽</a>
+<a href="../companies/森林河公司.html" class="nav-link" title="森林河公司">森林河公司</a>
+<a href="../companies/比亚迪.html" class="nav-link" title="比亚迪">比亚迪</a>
+<a href="../companies/波仙珠宝.html" class="nav-link" title="波仙珠宝">波仙珠宝</a>
+<a href="../companies/特许通讯.html" class="nav-link" title="特许通讯">特许通讯</a>
+<a href="../companies/盖可保险.html" class="nav-link" title="盖可保险">盖可保险</a>
+<a href="../companies/科比吸尘器.html" class="nav-link" title="科比吸尘器">科比吸尘器</a>
+<a href="../companies/穆迪.html" class="nav-link" title="穆迪">穆迪</a>
+<a href="../companies/精密铸件.html" class="nav-link" title="精密铸件">精密铸件</a>
+<a href="../companies/约翰斯曼维尔.html" class="nav-link" title="约翰斯曼维尔">约翰斯曼维尔</a>
+<a href="../companies/纽约梅隆银行.html" class="nav-link" title="纽约梅隆银行">纽约梅隆银行</a>
+<a href="../companies/美国合众银行.html" class="nav-link" title="美国合众银行">美国合众银行</a>
+<a href="../companies/美国家庭服务.html" class="nav-link" title="美国家庭服务">美国家庭服务</a>
+<a href="../companies/美国运通.html" class="nav-link" title="美国运通">美国运通</a>
+<a href="../companies/美国银行.html" class="nav-link" title="美国银行">美国银行</a>
+<a href="../companies/苹果.html" class="nav-link" title="苹果">苹果</a>
+<a href="../companies/蓝筹印花.html" class="nav-link" title="蓝筹印花">蓝筹印花</a>
+<a href="../companies/西方石油.html" class="nav-link" title="西方石油">西方石油</a>
+<a href="../companies/费希海默制服.html" class="nav-link" title="费希海默制服">费希海默制服</a>
+<a href="../companies/路博润.html" class="nav-link" title="路博润">路博润</a>
+<a href="../companies/通用再保险.html" class="nav-link" title="通用再保险">通用再保险</a>
+<a href="../companies/通用汽车.html" class="nav-link" title="通用汽车">通用汽车</a>
+<a href="../companies/通用电气.html" class="nav-link" title="通用电气">通用电气</a>
+<a href="../companies/雪佛龙.html" class="nav-link" title="雪佛龙">雪佛龙</a>
+<a href="../companies/韦斯科.html" class="nav-link" title="韦斯科">韦斯科</a>
+<a href="../companies/飞安公司.html" class="nav-link" title="飞安公司">飞安公司</a>
+<a href="../companies/马蒙集团.html" class="nav-link" title="马蒙集团">马蒙集团</a>
+<a href="../companies/高盛.html" class="nav-link" title="高盛">高盛</a>
+<a href="../companies/鲜果布衣.html" class="nav-link" title="鲜果布衣">鲜果布衣</a>
+<a href="../companies/麦克莱恩.html" class="nav-link" title="麦克莱恩">麦克莱恩</a>
+</div></div>
+<div class="nav-group">
+<div class="nav-group-title" onclick="toggle('人物')"><span class="caret"></span>人物<span class="badge">7</span></div>
+<div class="nav-group-items" id="人物">
+<a href="../people/B夫人.html" class="nav-link" title="B夫人">B夫人</a>
+<a href="../people/托德·库姆斯.html" class="nav-link" title="托德·库姆斯">托德·库姆斯</a>
+<a href="../people/格雷厄姆.html" class="nav-link" title="格雷厄姆">格雷厄姆</a>
+<a href="../people/格雷格·阿贝尔.html" class="nav-link" title="格雷格·阿贝尔">格雷格·阿贝尔</a>
+<a href="../people/泰德·韦施勒.html" class="nav-link" title="泰德·韦施勒">泰德·韦施勒</a>
+<a href="../people/芒格.html" class="nav-link" title="芒格">芒格</a>
+<a href="../people/阿吉特·贾恩.html" class="nav-link" title="阿吉特·贾恩">阿吉特·贾恩</a>
+</div></div>
+<a href="../changelog.html" class="nav-link nav-changelog">📋 更新日志</a>
+</div></aside>
+<main class="main">
+<article class="article">
+<div class="meta"><span class="type-badge type-合伙人信">合伙人信</span></div>
+<h1>1960 巴菲特致合伙人信</h1>
+<h2>一、1960年股市的整体情况</h2>
+<p>去年，我谈到1959年道琼斯工业指数（Dow-Jones Industrial Average）从583点涨到679点，涨幅16.4%，这个数字有些失真。那一年，几乎所有投资公司都赚了钱，但其中能赶上或超过道指涨幅的不足10%。道琼斯<a href="../concepts/能源.html" class="wikilink">公用事业</a>指数小幅下跌，铁路指数则大幅下滑。</p>
+<p>1960年，情形整个翻了过来。道指从679点跌到616点，跌了9.3%。就算加上期间收取的<a href="../concepts/股息.html" class="wikilink">股息</a>，持有指数的投资人整体仍亏损6.3%。公用事业指数却录得不错的涨幅。目前还有部分投资公司尚未公布业绩，我估计约90%的投资公司都跑赢了工业指数。大多数投资公司去年的整体收益率，看起来都在正负5%上下。在纽约证券交易所，普通股里有653只录得全年下跌，404只录得上涨。</p>
+<h2>二、1960年的业绩</h2>
+<p>我管理合伙人资金的目标，始终是长期业绩超越道指。我认为，从多年的维度来看，道指的走势大体上就代表了大型投资公司的表现。如果我们做不到这一点，这些合伙公司就没有存在的意义。</p>
+<p>不过，我也说过：即便我们真的实现了长期超越指数的目标，也不要以为我们每年都能领先。我们的方法是：在平盘或下跌的市场中跑赢指数，在上涨的市场中则可能与指数相当，甚至落后于指数。</p>
+<p>我觉得，在指数下跌30%而我们只跌15%的年份，远比我们和指数都涨了20%的年份要出色。长期来看，总会有好年头，也总会有差年头。为其中某一年的好坏而喜形于色或垂头丧气，完全没有意义。重要的是总成绩低于标准杆。高尔夫球场上，三杆洞打四杆，不如五杆洞打五杆好。无论遇到三杆洞还是五杆洞，我们都能低于标准杆——这种想法是不切实际的。</p>
+<p>我花这些篇幅讲道理，是因为今年加入了不少新合伙人，我想让他们清楚：我的目标是什么、我如何衡量是否达成了目标，以及我有哪些已知的局限。</p>
+<p>有了这个背景，大家应该不会感到意外：1960年是我们领先指数的一年。道指整体亏损6.3%，而我管理的七个全年运营的合伙账户取得了22.8%的收益。扣除运营费用之后，不含支付给有限合伙人的利息、也不含普通合伙人的分成，过去四年合伙公司的业绩如下：</p>
+<table>
+<tr><th>年份</th><th>全年运营账户数</th><th>合伙公司收益率</th><th>道指收益率</th></tr>
+<tr><td>1957</td><td>3</td><td>10.4%</td><td>-8.4%</td></tr>
+<tr><td>1958</td><td>5</td><td>40.9%</td><td>38.5%</td></tr>
+<tr><td>1959</td><td>6</td><td>25.9%</td><td>19.9%</td></tr>
+<tr><td>1960</td><td>7</td><td>22.8%</td><td>-6.3%</td></tr>
+</table>
+<p>需要再强调一点：上表是合伙公司的净收益。有限合伙人各自的净收益，取决于他们选择的合伙协议条款。</p>
+<p>整体收益或亏损均按市值计算。考虑到资金的进出，这种方法以年初清算价值和年末清算价值为计算基础。它与税务申报数据不同——报税时，证券按成本计算，盈亏只在实际出售时才予以确认。</p>
+<p>按<a href="../concepts/复利.html" class="wikilink">复利</a>计算，四年累计业绩如下：</p>
+<table>
+<tr><th>年份</th><th>合伙公司累计收益率</th><th>道指累计收益率</th></tr>
+<tr><td>1957</td><td>10.4%</td><td>-8.4%</td></tr>
+<tr><td>1958</td><td>55.6%</td><td>26.9%</td></tr>
+<tr><td>1959</td><td>95.9%</td><td>52.2%</td></tr>
+<tr><td>1960</td><td>140.6%</td><td>42.6%</td></tr>
+</table>
+<p>四年时间实在太短，不足以据此得出什么结论。但就现有证据来看，我们确实能在温和下跌或平盘的市场中跑赢指数，这一点有所印证。如果这是真的，那说明我们的投资组合比持有蓝筹股的人更保守，尽管我们的投资方式肯定和大多数人截然不同。等到蓝筹股强劲上涨的时候，我们可能很难追得上。</p>
+<h2>三、管理多个合伙账户</h2>
+<p>从前面的表格可以看出，合伙账户的数量在增加。与合伙公司的平均收益相比，没有任何一个账户始终领先或落后。我尽量让所有账户"按照相似比例投资相同的股票"，但每年各账户之间还是会有一些差异。把现在所有账户合并成一个，这个问题就迎刃而解了。这么做还能省去大量琐碎工作，并节省一定的运营费用。</p>
+<p>坦白说，我希望在未来几年内能推进这件事。问题在于，各位合伙人选择的合伙协议各有不同。除非全体合伙人一致同意，否则不会合并。</p>
+<h2>四、预先存入资金</h2>
+<p>有几位合伙人询问能否在年中追加投资。虽然我破过一次例，但凡是有多个合伙人的账户，年中修改合伙协议实在麻烦，所以对于这类账户，追加投资只能在年末进行。</p>
+<p>不过，合伙人可以预先存入资金，从收到之日起到年末，可获得6%的利息。到年末，视合伙人修改协议的情况，预先存入的资金连同利息将转为合伙人资本，此后参与盈亏分享。</p>
+<h2>五、桑伯恩地图公司</h2>
+<p>去年的信中提到，有一笔投资在我们的净资产中占比极重（35%），我还说希望这笔投资能在1960年了结。这个希望实现了。这笔投资规模较大，大家可能想多了解一些来龙去脉。</p>
+<p>桑伯恩地图公司 (Sanborn Map Co.) 的业务是出版并持续修订美国所有城市的超精细地图。举个例子，它绘制的奥马哈地图，卷宗重达约45斤，包含每一栋建筑的详尽信息。修订地图的方法是粘贴覆盖，用以标注新建筑、用途变更、新消防设施、结构材料变化等情况。地图大约每年修订一次，过了二三十年，无法再用粘贴覆盖的方式更新时，就重新出版。奥马哈的客户每年为地图修订支付的费用约为100美元。</p>
+<p>地图中包含街道地下主水管管径、消防栓位置、屋顶材料等详细信息，对火灾保险公司极有价值。保险公司总部的承保部门，凭借这些信息就能评估全国各地代理商承揽的业务。保险公司认为一图胜千言——通过地图，可以判断一项风险的定价是否合理、某个地区发生大规模火灾的概率、应采取何种再保险安排等。桑伯恩虽然也有公用事业公司、抵押贷款公司、税务机关等保险业以外的客户，但它的主要客户是约30家保险公司。</p>
+<p>75年来，这家公司几乎以垄断姿态经营，年年盈利，几乎完全不受经济衰退的影响，也无需任何销售推广。早年间，保险公司担心桑伯恩赚得太多，便安排了一批保险界的知名人士进入桑伯恩的董事会，充当监督的眼睛。</p>
+<p>进入50年代初，一种名为"记分卡"（carding）的新承保方法问世，蚕食了桑伯恩的业务。地图业务的税后利润从30年代末平均每年逾50万美元，跌至1958年和1959年的不足10万美元。考虑到同期经济整体上行的背景，这等于是几乎彻底丧失了昔日可观而稳定的盈利能力。</p>
+<p>然而，从30年代初开始，桑伯恩便着手积累自己的投资组合。公司业务不需要什么资本投入，所有<a href="../concepts/留存收益.html" class="wikilink">留存收益</a>都可以用于投资。日积月累，共投入约250万美元，大致一半债券、一半股票。过去十年尤为明显：投资组合欣欣向荣，主营的地图业务却每况愈下。</p>
+<p>让我用几个数字来说明这两者之间的天壤之别。1938年，道指在100至120点之间，桑伯恩的股价是每股110美元。1958年，道指涨到550点附近，桑伯恩的股价却只有每股45美元。而在此期间，桑伯恩的投资组合价值从每股约20美元涨到了每股65美元。这意味着：1938年，在经济和股市都颇为萧条的时候，买入桑伯恩股票的人给地图业务的估值是每股90美元（110美元减去与地图业务无关的20美元投资价值）。到了1958年，经济和股市的活力远胜当年，同样的地图业务，买入者给它的估值却是负20美元——地图业务白白奉送不说，买家还只愿意以七折的价格购买投资组合。</p>
+<p>这是怎么发生的？1958年的桑伯恩与1938年一样，仍然掌握着对<a href="../concepts/保险业.html" class="wikilink">保险行业</a>弥足珍贵的大量信息。如果要从头积累这些历年汇集的详尽资料，耗资将以千万美元计。尽管"记分卡"已经兴起，仍有逾5亿美元的火险保费是通过"地图"承保方式承揽的。然而，桑伯恩销售和包装信息产品的方式多年来一成不变，最终这种因循守旧就反映在了盈利数字上。</p>
+<p>投资组合表现优异，这反而让大多数董事觉得没有必要振兴地图业务。桑伯恩每年的销售额约为200万美元，持有的有价证券市值约700万美元。投资组合带来可观的收入，公司没有任何财务压力，保险公司对地图价格满意，股东也能收到分红。然而，在过去8年里，<a href="../concepts/股息.html" class="wikilink">股息</a>削减了5次——至于是否讨论过降低薪酬或压缩董事及委员费用，我查遍记录，一条也没找到。</p>
+<p>在我进入董事会之前，14位董事中有9位是保险界的知名人士，可在公司的105,000股流通股中，这9位合计只持有46股。他们在大公司身居要职，完全有财力多买些桑伯恩的股票，但这些人中持股最多的也不过10股。其中几位所经营的保险公司持有少量桑伯恩股票，但在各自的投资组合里不过沧海一粟。过去十年，凡涉及桑伯恩股票的交易，这些保险公司清一色都是卖方。</p>
+<p>第10位董事是公司律师，持有10股。第11位是一位<a href="../concepts/银行业.html" class="wikilink">银行家</a>，也是10股，他认清了公司的问题，积极地将问题指出来，后来还增持了股票。另外两位董事是桑伯恩的高管，合计持有约300股。他们有能力，也清楚公司存在的问题，却只能屈从于董事会的意志。最后登场的一位，是桑伯恩已故总裁的儿子，而那位已故总裁的遗孀持有约15,000股。</p>
+<p>1958年底，这位儿子对公司的颓势忍无可忍，要求出任公司最高职位，遭到拒绝后提交辞呈，辞呈获得了接受。此后不久，我们向他的母亲提议收购她所持有的那批股票，她同意了。当时还有另外两个大股东：一个持有约10,000股（由一家券商代客户持有），另一个持有约8,000股。他们都对现状相当不满，和我们一样，希望将投资组合从地图业务中剥离出来。</p>
+<p>此后，我们（包括关联方）通过公开市场持续买入，持股增至约24,000股，加上另外两个大股东的持仓，三方合计持股增至46,000股。我们的目标是：拆分两项业务，让投资组合实现公允价值，同时着手恢复地图业务的盈利能力。桑伯恩积累了丰富的原始信息，如果借助电子手段将这些数据转换为客户最易使用的形式，地图业务完全有望创造更大的利润空间。</p>
+<p>董事会对任何形式的变革都有相当大的抵制，尤其反感外来者主导——尽管管理层完全支持我们的方案，博思艾伦汉密尔顿咨询公司 (Booz, Allen & Hamilton) 也提出了类似的建议。为了避免委托书争夺战（这场争夺战很可能根本不会爆发，即便爆发了我们也必胜无疑），也为了不让大笔资金继续压在我觉得当时价格已经偏高的蓝筹股上白白耗时，我们最终拟定了一个方案：向所有希望退出的股东按公允价值提供兑现渠道。美国证券交易委员会 (SEC) 裁定该方案公平合理。桑伯恩约72%的股票，涉及1,600位股东中的50%，以获得投资组合对应证券公允价值的方式完成退出。留下的地图业务保有逾125万美元的政府债券和市政债券作为储备，同时消除了逾100万美元的潜在公司资本利得税。对于留守的股东而言，资产质量略有改善，每股盈利大幅提升，分红率也随之提高。</p>
+<p>上面这段简短的描述，不过是这笔投资经历的一个粗略概要。但它揭示了两点：第一，我们对持仓操作保持保密是必要的；第二，一年这么短的时间根本不足以衡量我们的成绩。这类控股型投资可遇而不可求。我们的主要利润来源，仍然是买入<a href="../concepts/低估.html" class="wikilink">低估</a>的证券、待低估修复后卖出，以及投资于利润取决于公司行动而非市场走势的特殊情况。随着合伙资金规模的持续增长，我们在"控股型投资"方面可能会遇到更多机会。</p>
+<p>审计师将在约一周内把财务报表和税务信息寄给各位。如果你对报表或这封信有任何疑问，请随时告诉我。</p>
+<p>沃伦·E·巴菲特</p>
+<p>1961年1月30日</p>
+</article>
+<section class="backlinks">
+<h2>🔗 链接到本页的文章（2）</h2><div class="bl-grid">
+<a href="../index-pages/巴菲特致股东信总览.html" class="bl-card"><span class="bl-name">巴菲特致股东信总览</span><span class="bl-type">索引</span></a>
+<a href="../concepts/留存收益.html" class="bl-card"><span class="bl-name">留存收益</span><span class="bl-type">概念</span></a>
+</div></section>
+</main>
+<script src="../nav.js"></script>
+<script src="../search.js"></script>
+<!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c8e93d0e80f9456280a3c041d2f04677"}'></script><!-- Cloudflare Pages Analytics --></body>
+</html>
